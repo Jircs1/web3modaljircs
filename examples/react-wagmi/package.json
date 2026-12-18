@@ -10,6 +10,6 @@
     "@web3modal/wagmi": "3.6.0-0dbdeb8c"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "4.2.1"
+    "@vitejs/plugin-react": "4.7.0"
   }
 }
