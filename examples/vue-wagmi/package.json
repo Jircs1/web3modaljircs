@@ -10,6 +10,6 @@
     "@web3modal/wagmi": "3.6.0-0dbdeb8c"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "5.0.2"
+    "@vitejs/plugin-vue": "5.2.4"
   }
 }
